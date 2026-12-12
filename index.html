@@ -1,0 +1,129 @@
+
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#090910">
+  <title>ZYRO — Where Gamers Get Noticed</title>
+  <style>
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      background: #090910;
+      color: #f7f7fb;
+      font-family: system-ui, sans-serif;
+    }
+    header {
+      padding: 24px 20px 18px;
+      border-bottom: 1px solid #252536;
+    }
+    .logo {
+      font-size: 30px;
+      font-weight: 900;
+      letter-spacing: 5px;
+      color: #a78bfa;
+    }
+    .tag {
+      color: #aaa8bd;
+      margin-top: 4px;
+      font-size: 13px;
+    }
+    main {
+      max-width: 620px;
+      margin: auto;
+      padding: 18px;
+    }
+    .welcome {
+      padding: 24px 20px;
+      border: 1px solid #34304d;
+      border-radius: 18px;
+      background: linear-gradient(140deg,#19152b,#10101a);
+    }
+    h1 { font-size: 25px; margin: 0 0 8px; }
+    .muted { color: #b9b7c9; line-height: 1.5; }
+    .button {
+      display: inline-block;
+      margin-top: 14px;
+      padding: 12px 18px;
+      border: 0;
+      border-radius: 12px;
+      background: #8b5cf6;
+      color: white;
+      font-weight: 750;
+      font-size: 15px;
+    }
+    .section { margin-top: 24px; font-weight: 800; }
+    .clip {
+      margin-top: 12px;
+      padding: 18px;
+      border-radius: 16px;
+      background: #171722;
+      border: 1px solid #29293a;
+    }
+    .preview {
+      height: 180px;
+      border-radius: 12px;
+      background: linear-gradient(135deg,#282044,#121827);
+      display: grid;
+      place-items: center;
+      color: #c4b5fd;
+      font-size: 34px;
+    }
+    nav {
+      position: sticky;
+      bottom: 0;
+      display: flex;
+      justify-content: space-around;
+      background: #101019;
+      border-top: 1px solid #29293a;
+      padding: 14px 4px;
+      color: #c7c5d6;
+    }
+    nav span { font-size: 12px; text-align: center; }
+    nav b { display: block; font-size: 18px; margin-bottom: 3px; }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="logo">ZYRO</div>
+    <div class="tag">WHERE GAMERS GET NOTICED</div>
+  </header>
+
+  <main>
+    <section class="welcome">
+      <h1>Your plays deserve the spotlight.</h1>
+      <div class="muted">
+        Share your best gameplay, discover rising players,
+        and build your gaming community.
+      </div>
+      <button class="button" onclick="document.getElementById('upload').click()">
+        + Choose a clip
+      </button>
+      <input id="upload" type="file" accept="video/*" hidden
+        onchange="document.getElementById('chosen').textContent =
+        this.files[0] ? 'Selected: ' + this.files[0].name : ''">
+      <p class="muted" id="chosen"></p>
+    </section>
+
+    <div class="section">Discover gameplay</div>
+
+    <article class="clip">
+      <div class="preview">▶</div>
+      <p><b>Top plays are coming</b></p>
+      <div class="muted">
+        This is a starter preview. Accounts, video uploads,
+        likes, comments, and the live community feed still
+        need to be connected.
+      </div>
+    </article>
+  </main>
+
+  <nav>
+    <span><b>⌂</b>Home</span>
+    <span><b>⌕</b>Discover</span>
+    <span><b>＋</b>Upload</span>
+    <span><b>♙</b>Profile</span>
+  </nav>
+</body>
+</html>
